@@ -1,0 +1,45 @@
+{
+  "name": "newspaper-crawler-js",
+  "version": "1.0.0",
+  "description": "JavaScript版本的新闻爬虫，支持多个新闻网站的统一爬取",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "crawler": "node simple-crawler.js",
+    "crawler:cron": "node simple-crawler.js --cron",
+    "automation": "node automation.js",
+    "auto:start": "node automation.js start",
+    "auto:run": "node automation.js run",
+    "auto:main": "node automation.js main",
+    "auto:demp": "node automation.js demp",
+    "auto:status": "node automation.js status",
+    "auto:setup": "node automation.js setup-service",
+    "scheduler": "node unified-scheduler.js",
+    "scheduler:manual": "node unified-scheduler.js --manual",
+    "scheduler:status": "node unified-scheduler.js --status"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "https": "^1.0.0",
+    "iconv-lite": "^0.6.3",
+    "node-cron": "^4.2.1",
+    "openai": "^5.16.0",
+    "p-limit": "^7.1.1",
+    "p-queue": "^8.1.0",
+    "proper-url-join": "^2.1.2",
+    "undici": "^7.15.0",
+    "url-join": "^5.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [
+    "crawler",
+    "newspaper",
+    "news",
+    "scraper"
+  ],
+  "author": "Kiro AI Assistant",
+  "license": "MIT"
+}

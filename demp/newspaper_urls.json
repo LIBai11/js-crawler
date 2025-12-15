@@ -1,0 +1,1472 @@
+[
+  {
+    "name": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/layout/202509/04/node_01.html",
+    "templateUrl": "https://paper.people.com.cn/rmrb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/2025-01/08/nbs.D110000gmrb_01.htm",
+    "templateUrl": "https://epaper.gmw.cn/gmrb/html/${yyyy}-${mm}/${dd}/nbs.D110000gmrb_01.htm"
+  },
+  {
+    "name": "北京日报",
+    "url": "https://bjrbdzb.bjd.com.cn/bjrb/mobile/2025/20250829/20250829_m.html?v=1756436641220#page0",
+    "templateUrl": "https://bjrbdzb.bjd.com.cn/bjrb/mobile/${yyyy}/${yyyymmdd}/${yyyymmdd}_m.html"
+  },
+  {
+    "name": "新京报",
+    "url": "https://epaper.bjnews.com.cn/html/2025/20250829/20250829_A01/20250829_A01_6807.html",
+    "templateUrl": "https://epaper.bjnews.com.cn/html/2025/${yyyymmdd}/${yyyymmdd}_A01/${yyyymmdd}_A01_6807.html"
+  },
+  {
+    "name": "天津日报",
+    "url": "http://epaper.tianjinwe.com/tjrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.tianjinwe.com/tjrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "山西日报",
+    "url": "http://epaper.sxrb.com/shtml/sxrb/20250814/index.shtml",
+    "templateUrl": "http://epaper.sxrb.com/shtml/sxrb/${yyyymmdd}/index.shtml"
+  },
+  {
+    "name": "山西晚报",
+    "url": "http://epaper.sxrb.com/wap/sxwb/20250829/list.html",
+    "templateUrl": "http://epaper.sxrb.com/wap/sxwb/${yyyymmdd}/list.html"
+  },
+  {
+    "name": "内蒙古日报",
+    "url": "https://szb.northnews.cn/nmgrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://szb.northnews.cn/nmgrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "北方新报",
+    "url": "https://szb.northnews.cn/bfxb/html/2025-08/28/node_1.htm?v=1",
+    "templateUrl": "https://szb.northnews.cn/bfxb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "河北日报",
+    "url": "https://hbrb.hebnews.cn/pc/paper/layout/202508/29/node_01.html",
+    "templateUrl": "https://hbrb.hebnews.cn/pc/paper/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "燕赵都市报",
+    "url": "https://yzdsb.hebnews.cn/pc/paper/layout/202508/29/node_01.html",
+    "templateUrl": "https://yzdsb.hebnews.cn/pc/paper/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "吉林日报",
+    "url": "http://jlrbszb.dajilin.com/pad/paper/layout/202508/29/node_01.html",
+    "templateUrl": "http://jlrbszb.dajilin.com/pad/paper/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "解放日报",
+    "url": "https://www.jfdaily.com/staticsg/res/html/journal/index.html?code=jfrb&date=2025-08-29&page=01",
+    "templateUrl": "https://www.jfdaily.com/staticsg/res/html/journal/index.html?code=jfrb&date=${yyyy}-${mm}-${dd}&page=01"
+  },
+  {
+    "name": "文汇报",
+    "url": "https://www.jfdaily.com/staticsg/res/html/journal/index.html?code=whb&date=2025-08-29&page=1",
+    "templateUrl": "https://www.jfdaily.com/staticsg/res/html/journal/index.html?code=whb&date=${yyyy}-${mm}-${dd}&page=1"
+  },
+  {
+    "name": "辽宁日报",
+    "url": "https://epaper.lnd.com.cn/lnrbepaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://epaper.lnd.com.cn/lnrbepaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "黑龙江日报",
+    "url": "http://epaper.hljnews.cn/hljrb/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://epaper.hljnews.cn/hljrb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "黑龙江生活报",
+    "url": "http://epaper.hljnews.cn/shb/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://epaper.hljnews.cn/shb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "扬子晚报",
+    "url": "https://epaper.yzwb.net/pc/layout/202508/29/node_A03.html",
+    "templateUrl": "https://epaper.yzwb.net/pc/layout/${yyyymm}/${dd}/node_A03.html"
+  },
+  {
+    "name": "新华日报",
+    "url": "https://xh.xhby.net/pc/layout/202508/29/node_1.html",
+    "templateUrl": "https://xh.xhby.net/pc/layout/${yyyymm}/${dd}/node_1.html"
+  },
+  {
+    "name": "江南时报",
+    "url": "https://jnsb.xhby.net/pc/layout/202508/28/node_A01.html",
+    "templateUrl": "https://jnsb.xhby.net/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "现代快报",
+    "url": "https://szb.xdplus.cn/xdkb/pc/column/202508/29/node_A1.html",
+    "templateUrl": "https://szb.xdplus.cn/xdkb/pc/column/${yyyymm}/${dd}/node_A1.html"
+  },
+  {
+    "name": "江苏经济报",
+    "url": "https://jsjjb.xhby.net/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "https://jsjjb.xhby.net/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "浙江日报",
+    "url": "https://zjrb.zjol.com.cn/html/2025-08/29/node_18.htm",
+    "templateUrl": "https://zjrb.zjol.com.cn/html/${yyyy}-${mm}/${dd}/node_18.htm"
+  },
+  {
+    "name": "福建日报",
+    "url": "https://fjrb.fjdaily.com/pc/col/202508/28/node_01.html",
+    "templateUrl": "https://fjrb.fjdaily.com/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "安徽日报",
+    "url": "https://szb.ahnews.com.cn/ahrb/layout/202508/29/node_01.html",
+    "templateUrl": "https://szb.ahnews.com.cn/ahrb/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "江西日报",
+    "url": "https://jxrb.jxwmw.cn/",
+    "templateUrl": "https://jxrb.jxwmw.cn/"
+  },
+  {
+    "name": "大众日报",
+    "url": "https://paper.dzwww.com/dzrb/content/20250829/Page01NU.htm",
+    "templateUrl": "https://paper.dzwww.com/dzrb/content/${yyyymmdd}/Page01NU.htm"
+  },
+  {
+    "name": "齐鲁晚报",
+    "url": "https://epaper.qlwb.com.cn/qlwb/content/20250828/PageArticleIndexLB.htm",
+    "templateUrl": "https://epaper.qlwb.com.cn/qlwb/content/${yyyymmdd}/PageArticleIndexLB.htm"
+  },
+  {
+    "name": "河南日报",
+    "url": "https://newpaper.dahe.cn/hnrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://newpaper.dahe.cn/hnrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "大河报",
+    "url": "https://newpaper.dahe.cn/dhb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://newpaper.dahe.cn/dhb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "湖北日报",
+    "url": "https://epaper.hubeidaily.net/pc/column/202508/29/node_01.html",
+    "templateUrl": "https://epaper.hubeidaily.net/pc/column/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "南方日报",
+    "url": "https://epaper.nfnews.com/nfdaily/html/202508/29/node_A01.html",
+    "templateUrl": "https://epaper.nfnews.com/nfdaily/html/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "羊城晚报",
+    "url": "https://ep.ycwb.com/epaper/ycwb/html/2025-08/29/node_2988.htm",
+    "templateUrl": "https://ep.ycwb.com/epaper/ycwb/html/${yyyy}-${mm}/${dd}/node_2988.htm"
+  },
+  {
+    "name": "湖南日报",
+    "url": "https://epaper.voc.com.cn/hnrb/html/2025-08/29/node_201.htm",
+    "templateUrl": "https://epaper.voc.com.cn/hnrb/html/${yyyy}-${mm}/${dd}/node_201.htm"
+  },
+  {
+    "name": "三湘都市报",
+    "url": "https://epaper.voc.com.cn/sxdsb/html/2025-08/29/node_19.htm",
+    "templateUrl": "https://epaper.voc.com.cn/sxdsb/html/${yyyy}-${mm}/${dd}/node_19.htm"
+  },
+  {
+    "name": "潇湘晨报",
+    "url": "http://epaper.xxcb.cn/html/2025-08/29/node_106.htm",
+    "templateUrl": "http://epaper.xxcb.cn/html/${yyyy}-${mm}/${dd}/node_106.htm"
+  },
+  {
+    "name": "重庆日报",
+    "url": "https://epaper.cqrb.cn/cqrb/2025-08/29/001/node.htm",
+    "templateUrl": "https://epaper.cqrb.cn/cqrb/${yyyy}-${mm}/${dd}/001/node.htm"
+  },
+  {
+    "name": "重庆晚报",
+    "url": "https://epaper.cqdsrb.com.cn/html/202508/29/node_001.html",
+    "templateUrl": "https://epaper.cqdsrb.com.cn/html/${yyyymm}/${dd}/node_001.html"
+  },
+  {
+    "name": "海南日报",
+    "url": "http://news.hndaily.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://news.hndaily.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "广西日报",
+    "url": "https://gxrb.gxrb.com.cn/?name=gxrb&date=2025-08-29&code=002",
+    "templateUrl": "https://gxrb.gxrb.com.cn/?name=gxrb&date=${yyyy}-${mm}-${dd}&code=002"
+  },
+  {
+    "name": "南国早报",
+    "url": "https://ngzb.gxrb.com.cn/?name=ngzb&date=2025-08-29&code=001",
+    "templateUrl": "https://ngzb.gxrb.com.cn/?name=ngzb&date=${yyyy}-${mm}-${dd}&code=001"
+  },
+  {
+    "name": "南国今报",
+    "url": "https://ngjb.gxrb.com.cn/?name=ngjb&date=2024-12-31&code=001",
+    "templateUrl": "https://ngjb.gxrb.com.cn/?name=ngjb&date=${yyyy}-${mm}-${dd}&code=001"
+  },
+  {
+    "name": "四川日报",
+    "url": "https://epaper.scdaily.cn/shtml/scrb/20250829/index.shtml",
+    "templateUrl": "https://epaper.scdaily.cn/shtml/scrb/${yyyymmdd}/index.shtml"
+  },
+  {
+    "name": "云南日报",
+    "url": "https://yndaily.yunnan.cn/202508/29/node_01.html",
+    "templateUrl": "https://yndaily.yunnan.cn/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "贵州日报",
+    "url": "http://szb.eyesnews.cn/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://szb.eyesnews.cn/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "西藏日报",
+    "url": "https://xjrb.ts.cn/xjrb/20250829/1.html;jsessionid=885322D62F7251279E12E64C8A35AD8E",
+    "templateUrl": "https://xjrb.ts.cn/xjrb/${yyyymmdd}/1.html"
+  },
+  {
+    "name": "陕西日报",
+    "url": "https://esb.sxdaily.com.cn/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://esb.sxdaily.com.cn/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "宁夏日报",
+    "url": "https://szb.nxrb.cn/nxrb/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://szb.nxrb.cn/nxrb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "青海日报",
+    "url": "https://epaper.tibet3.com/qhrb/html/202508/29/node_1.html",
+    "templateUrl": "https://epaper.tibet3.com/qhrb/html/${yyyymm}/${dd}/node_1.html"
+  },
+  {
+    "name": "新疆日报",
+    "url": "https://xjrb.ts.cn/xjrb/20250829/2.html",
+    "templateUrl": "https://xjrb.ts.cn/xjrb/${yyyymmdd}/2.html"
+  },
+  {
+    "name": "保定日报",
+    "url": "http://epaper.bdall.com/rbpaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://epaper.bdall.com/rbpaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "保定晚报",
+    "url": "http://epaper.bdall.com/wbpaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://epaper.bdall.com/wbpaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "沧州日报",
+    "url": "http://czrb.bohaitoday.com/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://czrb.bohaitoday.com/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "邢台日报",
+    "url": "http://www.ncwb.cn/epaper/xtrb/pc/col/202508/29/col_01.html",
+    "templateUrl": "http://www.ncwb.cn/epaper/xtrb/pc/col/${yyyymm}/${dd}/col_01.html"
+  },
+  {
+    "name": "邯郸日报",
+    "url": "https://szb.handannews.com.cn/rbpaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://szb.handannews.com.cn/rbpaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "石家庄日报",
+    "url": "http://sjzrb.sjzdaily.com.cn/sjzrbpaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://sjzrb.sjzdaily.com.cn/sjzrbpaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "唐山劳动日报",
+    "url": "https://epaper.huanbohainews.com.cn/tsldrb/pc/col/202508/29/node_1.html",
+    "templateUrl": "https://epaper.huanbohainews.com.cn/tsldrb/pc/col/${yyyymm}/${dd}/node_1.html"
+  },
+  {
+    "name": "张家口日报",
+    "url": "http://szbk.zjknews.com/zjkrb/2025/08/29/1.html;jsessionid=38966B34D898835B998E0A722D522472",
+    "templateUrl": "http://szbk.zjknews.com/zjkrb/${yyyy}/${mm}/${dd}/1.html"
+  },
+  {
+    "name": "秦皇岛日报",
+    "url": "https://www.founderfx.cn/elecPublish/paperContent?id=11164",
+    "templateUrl": "https://www.founderfx.cn/elecPublish/paperContent?id=11164"
+  },
+  {
+    "name": "承德晚报",
+    "url": "https://paper.hehechengde.cn/cdrb/pc/col/202508/29/node_01.html",
+    "templateUrl": "https://paper.hehechengde.cn/cdrb/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "承德日报",
+    "url": "https://paper.hehechengde.cn/cdrb/pc/col/202508/28/node_01.html",
+    "templateUrl": "https://paper.hehechengde.cn/cdrb/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "报纸",
+    "url": "http://epaper.lfcmw.com/rbpaper/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "http://epaper.lfcmw.com/rbpaper/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "衡水日报",
+    "url": "http://szb.yiitai.com/pc/index.html?spm=zm1325-001.0.0.1.OzzmqI#/hengsrb",
+    "templateUrl": "http://szb.yiitai.com/pc/index.html?spm=zm1325-001.0.0.1.OzzmqI#/hengsrb"
+  },
+  {
+    "name": "太原日报",
+    "url": "http://epaper.tyrbw.com/tyrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.tyrbw.com/tyrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "太原晚报",
+    "url": "http://epaper.tyrbw.com/tywb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.tyrbw.com/tywb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "晋城日报",
+    "url": "https://www.jcnews.com.cn/jinchengMini/site/content/2822720250828165407.html",
+    "templateUrl": "https://www.jcnews.com.cn/jinchengMini/site/content/28227${yyyymmdd}165407.html"
+  },
+  {
+    "name": "长治日报",
+    "url": "https://epaper.ichangzhi.com.cn/czrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://epaper.ichangzhi.com.cn/czrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "阳泉日报",
+    "url": "http://epaper.yqnews.com.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.yqnews.com.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "运城日报",
+    "url": "http://epaper.sxycrb.com/rbpaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://epaper.sxycrb.com/rbpaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "大同日报",
+    "url": "http://epaper.dtnews.cn/dtrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.dtnews.cn/dtrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "大同晚报",
+    "url": "http://epaper.dtnews.cn/dtwb/html/2024-03/06/index_2024-03-06.htm",
+    "templateUrl": "http://epaper.dtnews.cn/dtwb/html/${yyyy}-${mm}/${dd}/index_${yyyy}-${mm}-${dd}.htm"
+  },
+  {
+    "name": "朔州日报",
+    "url": "http://epaper.shuozhounews.cn:8088/",
+    "templateUrl": "http://epaper.shuozhounews.cn:8088/"
+  },
+  {
+    "name": "晋中日报",
+    "url": "http://paper.jzxww.com.cn/jzrb/html/2025-08/29/node_2.htm",
+    "templateUrl": "http://paper.jzxww.com.cn/jzrb/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "忻州日报",
+    "url": "http://szb.xzrbw.com/epaper/2025-08/29/node_1.html",
+    "templateUrl": "http://szb.xzrbw.com/epaper/${yyyy}-${mm}/${dd}/node_1.html"
+  },
+  {
+    "name": "忻州晚报",
+    "url": "http://szb.xzrbw.com/xzwb/2025-08/20/node_1.html",
+    "templateUrl": "http://szb.xzrbw.com/xzwb/${yyyy}-${mm}/${dd}/node_1.html"
+  },
+  {
+    "name": "吕梁日报",
+    "url": "https://www.sxllnews.cn/xyllrb/pc/col/202508/29/l1.html",
+    "templateUrl": "https://www.sxllnews.cn/xyllrb/pc/col/${yyyymm}/${dd}/l1.html"
+  },
+  {
+    "name": "呼和浩特日报",
+    "url": "https://static.0471tv.org.cn/rb/pc/col/202508/29/node_rb01.html",
+    "templateUrl": "https://static.0471tv.org.cn/rb/pc/col/${yyyymm}/${dd}/node_rb01.html"
+  },
+  {
+    "name": "通辽日报",
+    "url": "https://epaper.tongliaowang.com/paper/pc/layout/202508/29/node_1B.html",
+    "templateUrl": "https://epaper.tongliaowang.com/paper/pc/layout/${yyyymm}/${dd}/node_1B.html"
+  },
+  {
+    "name": "沈阳日报",
+    "url": "https://epaper.syd.com.cn/syrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://epaper.syd.com.cn/syrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "包头日报",
+    "url": "https://btrb.baotounews.com.cn/paper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://btrb.baotounews.com.cn/paper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "包头晚报",
+    "url": "https://btwb.baotounews.com.cn/paper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://btwb.baotounews.com.cn/paper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "呼伦贝尔日报",
+    "url": "https://nginx-hlbr.hlbrnews.com.cn/hlbr/epaper/column/202508/29/l01.html",
+    "templateUrl": "https://nginx-hlbr.hlbrnews.com.cn/hlbr/epaper/column/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "营口日报",
+    "url": "http://www.ykd.com.cn/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://www.ykd.com.cn/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "铁岭日报",
+    "url": "http://szb.yiitai.com/pc/index.html#/tlrb",
+    "templateUrl": "http://szb.yiitai.com/pc/index.html#/tlrb"
+  },
+  {
+    "name": "长春日报",
+    "url": "https://epaper.changchunews.cn/ccwb/column/202508/29/l01B.html",
+    "templateUrl": "https://epaper.changchunews.cn/ccwb/column/${yyyymm}/${dd}/l01B.html"
+  },
+  {
+    "name": "阜新日报",
+    "url": "http://szb.fxrbs.cn:81/fxrb/html/2025-08/29/node_1.htm",
+    "templateUrl": "http://szb.fxrbs.cn:81/fxrb/html/${yyyy}-${mm}/${dd}/node_1.htm"
+  },
+  {
+    "name": "朝阳日报",
+    "url": "http://newpaper.cynews.com.cn/cyrm/epaper/column/202508/29/l01.html",
+    "templateUrl": "http://newpaper.cynews.com.cn/cyrm/epaper/column/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "白城日报",
+    "url": "http://bcrbszb.bcxww.com/pc/paper/layout/202508/29/node_01.html",
+    "templateUrl": "http://bcrbszb.bcxww.com/pc/paper/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "松原日报",
+    "url": "http://szb.syxww.cn/Html/szbz/20250829/Index.Html",
+    "templateUrl": "http://szb.syxww.cn/Html/szbz/${yyyymmdd}/Index.Html"
+  },
+  {
+    "name": "鹤岗日报",
+    "url": "https://hgrb.dbw.cn/Html/szbz/20211001/Index.Html",
+    "templateUrl": "https://hgrb.dbw.cn/Html/szbz/${yyyymmdd}/Index.Html"
+  },
+  {
+    "name": "双鸭山日报",
+    "url": "https://sysrb.dbw.cn/Html/szbz/20250829/Index.Html",
+    "templateUrl": "https://sysrb.dbw.cn/Html/szbz/${yyyymmdd}/Index.Html"
+  },
+  {
+    "name": "大庆日报",
+    "url": "https://epaper.dqdaily.com/rb.html",
+    "templateUrl": "https://epaper.dqdaily.com/rb.html"
+  },
+  {
+    "name": "大庆晚报",
+    "url": "https://wbnews.dqdaily.com/dqwb/Pages/digitalnews/wbnews.html",
+    "templateUrl": "https://wbnews.dqdaily.com/dqwb/Pages/digitalnews/wbnews.html"
+  },
+  {
+    "name": "七台河日报",
+    "url": "http://www2.qthnews.org.cn:8090/qthrb/pc/layout/202503/28/node_01.html",
+    "templateUrl": "http://www2.qthnews.org.cn:8090/qthrb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "无锡日报",
+    "url": "http://szb.wxrb.com/layout/202508/29/node_A01.html",
+    "templateUrl": "http://szb.wxrb.com/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "南京日报",
+    "url": "http://njrb.njdaily.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://njrb.njdaily.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "绥化日报",
+    "url": "https://www.suihuaxw.org.cn/paper/shrb/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://www.suihuaxw.org.cn/paper/shrb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "报纸",
+    "url": "https://www.subaonet.com/",
+    "templateUrl": "https://www.subaonet.com/"
+  },
+  {
+    "name": "南通日报",
+    "url": "https://nginx-ntfb.ntfabu.com/ntfb/zgnt/ntrbszb/pc/layout/202508/29/lA01.html",
+    "templateUrl": "https://nginx-ntfb.ntfabu.com/ntfb/zgnt/ntrbszb/pc/layout/${yyyymm}/${dd}/lA01.html"
+  },
+  {
+    "name": "盐城晚报",
+    "url": "https://paper.ycnews.cn/wb/pc/202508/29/node_01.html",
+    "templateUrl": "https://paper.ycnews.cn/wb/pc/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "泰州日报",
+    "url": "http://www.tznews.https://sz.tznews.cn/tzrb/pc/layout/202508/29/node_A01.htmlcn/site/index.html",
+    "templateUrl": "https://sz.tznews.cn/tzrb/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "连云港日报",
+    "url": "http://lygrbepaper.lygfb.cn/Home/Page/index/mdid/277944.html",
+    "templateUrl": "http://lygrbepaper.lygfb.cn/Home/Page/index/mdid/277944.html"
+  },
+  {
+    "name": "宿迁日报",
+    "url": "https://www.sqdaily.com/Home/Page/index/mdid/277921.html",
+    "templateUrl": "https://www.sqdaily.com/Home/Page/index/mdid/277921.html"
+  },
+  {
+    "name": "杭州日报",
+    "url": "https://hzdaily.hangzhou.com.cn/hzrb/2025/08/29/page_detail_1_20250829A01.html",
+    "templateUrl": "https://hzdaily.hangzhou.com.cn/hzrb/${yyyy}/${mm}/${dd}/page_detail_1_${yyyymmdd}A01.html"
+  },
+  {
+    "name": "宁波晚报",
+    "url": "http://daily.cnnb.com.cn/nbwb/html/2024-03/31/node_51.htm",
+    "templateUrl": "http://daily.cnnb.com.cn/nbwb/html/${yyyy}-${mm}/${dd}/node_51.htm"
+  },
+  {
+    "name": "宁波日报",
+    "url": "http://epaper.cnnb.com.cn/nbrb/pc/layout/202508/29/node_A1.html",
+    "templateUrl": "http://epaper.cnnb.com.cn/nbrb/pc/layout/${yyyymm}/${dd}/node_A1.html"
+  },
+  {
+    "name": "温州日报",
+    "url": "http://szb.66wz.com/newspaper?mediaKey=wzrb&publishTime=2025-08-29&classify=0&id=1&showArticleDetail=false",
+    "templateUrl": "http://szb.66wz.com/newspaper?mediaKey=wzrb&publishTime=${yyyy}-${mm}-${dd}&classify=0&id=1&showArticleDetail=false"
+  },
+  {
+    "name": "嘉兴日报",
+    "url": "https://jxrb.cnjxol.com/jxrbPaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://jxrb.cnjxol.com/jxrbPaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "金华日报",
+    "url": "https://epaper.jhnews.com.cn/jhrb//jhrbpaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://epaper.jhnews.com.cn/jhrb//jhrbpaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "金华晚报",
+    "url": "https://epaper.jhnews.com.cn/jrwb/jhwbpaper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://epaper.jhnews.com.cn/jrwb/jhwbpaper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "衢州日报",
+    "url": "https://qzrb.qz828.com/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://qzrb.qz828.com/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "衢州晚报",
+    "url": "https://qzwb.qz828.com/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://qzwb.qz828.com/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "合肥日报",
+    "url": "https://newspaper.hf365.com/hfrb/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "https://newspaper.hf365.com/hfrb/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "合肥晚报",
+    "url": "https://newspaper.hf365.com/hfwb/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "https://newspaper.hf365.com/hfwb/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "台州日报",
+    "url": "https://paper.taizhou.com.cn/taizhou/tzrb/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://paper.taizhou.com.cn/taizhou/tzrb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "台州晚报",
+    "url": "http://paper.taizhou.com.cn/taizhou/tzwb/pc/layout/202508/29/node_01.html",
+    "templateUrl": "http://paper.taizhou.com.cn/taizhou/tzwb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "芜湖日报",
+    "url": "https://epaper.wuhunews.cn/pc/whrb/layout/202508/29/node_A01.html",
+    "templateUrl": "https://epaper.wuhunews.cn/pc/whrb/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "大江晚报",
+    "url": "https://epaper.wuhunews.cn/pc/djwb/layout/202508/29/node_A01.html",
+    "templateUrl": "https://epaper.wuhunews.cn/pc/djwb/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "蚌埠日报",
+    "url": "http://epaper.bbnews.cn:8080/szbhtm/rb/content/20250829/Page01DK.htm",
+    "templateUrl": "http://epaper.bbnews.cn:8080/szbhtm/rb/content/${yyyymmdd}/Page01DK.htm"
+  },
+  {
+    "name": "淮南日报",
+    "url": "https://hnrb.huainannet.com/202508/29/node_01.html",
+    "templateUrl": "https://hnrb.huainannet.com/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "淮北日报",
+    "url": "https://epaper.hbnews.net/epaper/hbrb/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "https://epaper.hbnews.net/epaper/hbrb/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "安庆日报",
+    "url": "https://aqdzb.aqnews.com.cn/epaper/read.do?m=i&iid=12507&idate=1_2025-08-29",
+    "templateUrl": "https://aqdzb.aqnews.com.cn/epaper/read.do?m=i&iid=12507&idate=1_${yyyy}-${mm}-${dd}"
+  },
+  {
+    "name": "铜陵日报",
+    "url": "https://szb.tlnews.cn/tlrb/tlrb/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "https://szb.tlnews.cn/tlrb/tlrb/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "滁州日报",
+    "url": "http://szbk.chuzhou.cn/czrb/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "http://szbk.chuzhou.cn/czrb/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "黄山日报",
+    "url": "http://www.hsdaily.cn/paperindex.htm",
+    "templateUrl": "http://www.hsdaily.cn/paperindex.htm"
+  },
+  {
+    "name": "拂晓报",
+    "url": "http://www.zgfxnews.com/mp/fxb/pc/layout/",
+    "templateUrl": "http://www.zgfxnews.com/mp/fxb/pc/layout/"
+  },
+  {
+    "name": "池州日报",
+    "url": "http://czrb.chiznews.com:8081/czrb/20250829/html/index.htm",
+    "templateUrl": "http://czrb.chiznews.com:8081/czrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "阜阳日报",
+    "url": "https://test.fynews.net/epaper/read.do?m=i&iid=4230&idate=1_2025-08-28",
+    "templateUrl": "https://test.fynews.net/epaper/read.do?m=i&iid=4230&idate=1_${yyyy}-${mm}-${dd}"
+  },
+  {
+    "name": "宣城日报",
+    "url": "http://epaperpc.newsxc.com/epaper/read.do?m=i&iid=5851&idate=1_2025-08-29",
+    "templateUrl": "http://epaperpc.newsxc.com/epaper/read.do?m=i&iid=5851&idate=1_${yyyy}-${mm}-${dd}"
+  },
+  {
+    "name": "皖西日报",
+    "url": "http://wxrb.luaninfo.com/wx/20250829/Page01CJ.htm",
+    "templateUrl": "http://wxrb.luaninfo.com/wx/${yyyymmdd}/Page01CJ.htm"
+  },
+  {
+    "name": "福州日报",
+    "url": "http://mag.fznews.com.cn/fzrb/paperindex.htm",
+    "templateUrl": "http://mag.fznews.com.cn/fzrb/paperindex.htm"
+  },
+  {
+    "name": "厦门日报",
+    "url": "https://epaper.xmrb.com/xmrb/pc/col/202508/29/node_A01.html",
+    "templateUrl": "https://epaper.xmrb.com/xmrb/pc/col/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "厦门晚报",
+    "url": "https://epaper.xmrb.com/xmwb/pc/col/202508/29/node_A01.html",
+    "templateUrl": "https://epaper.xmrb.com/xmwb/pc/col/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "莆田晚报",
+    "url": "http://www.ptwbs.net/listsdzb-37.html",
+    "templateUrl": "http://www.ptwbs.net/listsdzb-37.html"
+  },
+  {
+    "name": "三明日报",
+    "url": "https://smrb.smnet.com.cn/pc/layout/202508/29/node_1.html",
+    "templateUrl": "https://smrb.smnet.com.cn/pc/layout/${yyyymm}/${dd}/node_1.html"
+  },
+  {
+    "name": "闽南日报",
+    "url": "http://zzxww.com/202508/29/node_01.html",
+    "templateUrl": "http://zzxww.com/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "闽西日报",
+    "url": "http://www.mxrb.cn/dzb/mxrb/2025-08/29/node_01.html",
+    "templateUrl": "http://www.mxrb.cn/dzb/mxrb/${yyyy}-${mm}/${dd}/node_01.html"
+  },
+  {
+    "name": "闽北日报",
+    "url": "https://mbrb.greatwuyi.com/202508/29/node_1.html",
+    "templateUrl": "https://mbrb.greatwuyi.com/${yyyymm}/${dd}/node_1.html"
+  },
+  {
+    "name": "泉州晚报",
+    "url": "https://szb.qzwb.com/qzwb/pc/col/202508/29/node_01.html",
+    "templateUrl": "https://szb.qzwb.com/qzwb/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "南昌日报",
+    "url": "http://www.ncrbw.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://www.ncrbw.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "萍乡日报",
+    "url": "https://www.cnepaper.com/pxrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://www.cnepaper.com/pxrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "闽东日报",
+    "url": "http://szb.ndpic.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://szb.ndpic.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "九江日报",
+    "url": "https://jjrb.jjxw.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://jjrb.jjxw.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "鹰潭日报",
+    "url": "http://ytpaper.ytnews.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://ytpaper.ytnews.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "宜春日报",
+    "url": "https://epaper.newsyc.com:9443/ycrb/pc/202508/29/node_02.htmlhttp://www.newsyc.com/",
+    "templateUrl": "https://epaper.newsyc.com:9443/ycrb/pc/${yyyymm}/${dd}/node_02.html"
+  },
+  {
+    "name": "赣南日报",
+    "url": "http://szb.newskj.com/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://szb.newskj.com/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "井冈山报",
+    "url": "http://szb.jgsdaily.com:9999/epaper/jgsb/html/2025/08/29/01/default.htm",
+    "templateUrl": "http://szb.jgsdaily.com:9999/epaper/jgsb/html/${yyyy}/${mm}/${dd}/01/default.htm"
+  },
+  {
+    "name": "青岛日报",
+    "url": "https://epaper.qingdaonews.com/qdrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://epaper.qingdaonews.com/qdrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "青岛晚报",
+    "url": "https://epaper.guanhai.com.cn/conpaper/qdwb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://epaper.guanhai.com.cn/conpaper/qdwb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "济南日报",
+    "url": "http://jnrb.e23.cn/jnrb/html/2025/20250829/20250829_001/jnrb_20250829_00000_001.html?G3AOCBZEIUWN#0",
+    "templateUrl": "http://jnrb.e23.cn/jnrb/html/${yyyy}/${yyyymmdd}/${yyyymmdd}_001/jnrb_${yyyymmdd}_00000_001.html"
+  },
+  {
+    "name": "济南时报",
+    "url": "http://jnsb.e23.cn/jnsb/html/2025/20250829/20250829_001/jnsb_20250829_00000_001.html?PO43U31A80JX#0",
+    "templateUrl": "http://jnsb.e23.cn/jnsb/html/${yyyy}/${yyyymmdd}/${yyyymmdd}_001/jnsb_${yyyymmdd}_00000_001.html?PO43U31A80JX#0"
+  },
+  {
+    "name": "上饶日报",
+    "url": "http://paper.srxww.com/pc/column/202508/29/node_01.html",
+    "templateUrl": "http://paper.srxww.com/pc/column/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "淄博日报",
+    "url": "https://paper.zbnews.net/zbrb/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "https://paper.zbnews.net/zbrb/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "枣庄日报",
+    "url": "http://www.zzrbw.com/zzrbPaper/PC/layout/202508/29/node_01.html",
+    "templateUrl": "http://www.zzrbw.com/zzrbPaper/PC/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "烟台日报",
+    "url": "https://www.shm.com.cn/szb/ytrb/paper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://www.shm.com.cn/szb/ytrb/paper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "烟台晚报",
+    "url": "https://www.shm.com.cn/szb/ytwb/paper/pc/layout/202508/29/node_A01.html",
+    "templateUrl": "https://www.shm.com.cn/szb/ytwb/paper/pc/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "潍坊日报",
+    "url": "http://wfrb.wfnews.com.cn/content/20250829/Page01JQ.htm",
+    "templateUrl": "http://wfrb.wfnews.com.cn/content/${yyyymmdd}/Page01JQ.htm"
+  },
+  {
+    "name": "济宁日报",
+    "url": "http://www.jn001.com/paperpc/layout/202508/29/node_01.html",
+    "templateUrl": "http://www.jn001.com/paperpc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "德州日报",
+    "url": "https://dzb.dezhoudaily.com/shtml/dzrb/2025/20250829/index.shtml",
+    "templateUrl": "https://dzb.dezhoudaily.com/shtml/dzrb/${yyyy}/${yyyymmdd}/index.shtml"
+  },
+  {
+    "name": "临沂日报",
+    "url": "https://lyrb.langya.cn/paper/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://lyrb.langya.cn/paper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "沂蒙晚报",
+    "url": "https://ymwb.langya.cn/paper/pc/layout/202508/21/node_01.html",
+    "templateUrl": "https://ymwb.langya.cn/paper/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "抚州日报",
+    "url": "https://ipaper.zgfznews.com/bz/html/index.html?date=2025-08-29&pageIndex=1&cid=46",
+    "templateUrl": "https://ipaper.zgfznews.com/bz/html/index.html?date=${yyyy}-${mm}-${dd}&pageIndex=1&cid=46"
+  },
+  {
+    "name": "聊城日报",
+    "url": "http://lcrb.lcxw.cn/paper/pc/layout/202508/28/node_A1.html",
+    "templateUrl": "http://lcrb.lcxw.cn/paper/pc/layout/${yyyymm}/${dd}/node_A1.html"
+  },
+  {
+    "name": "聊城晚报",
+    "url": "http://lcrb.lcxw.cn/lcwb/pc/layout/202508/28/node_01.html",
+    "templateUrl": "http://lcrb.lcxw.cn/lcwb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "聊城日报",
+    "url": "http://lcrb.lcxw.cn/paper/pc/layout/202508/28/node_A1.html",
+    "templateUrl": "http://lcrb.lcxw.cn/paper/pc/layout/${yyyymm}/${dd}/node_A1.html"
+  },
+  {
+    "name": "日照日报",
+    "url": "https://epaper.rznews.cn/shtml/rzrb/20250829/index.shtml",
+    "templateUrl": "https://epaper.rznews.cn/shtml/rzrb/${yyyymmdd}/index.shtml"
+  },
+  {
+    "name": "滨州日报",
+    "url": "https://paper.bzrb.net/bzrb/20250829/html/index.htm",
+    "templateUrl": "https://paper.bzrb.net/bzrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "开封日报",
+    "url": "https://epaper.kf.cn/paper/kfrb/2025-08-29/newspaper.html?edition=0",
+    "templateUrl": "https://epaper.kf.cn/paper/kfrb/${yyyy}-${mm}-${dd}/newspaper.html?edition=0"
+  },
+  {
+    "name": "郑州日报",
+    "url": "https://zzrb.zynews.cn/html/2025-08/29/node_3.htm",
+    "templateUrl": "https://zzrb.zynews.cn/html/${yyyy}-${mm}/${dd}/node_3.htm"
+  },
+  {
+    "name": "郑州晚报",
+    "url": "https://zzwb.zynews.cn/html/2025-08/29/node_102.htm",
+    "templateUrl": "https://zzwb.zynews.cn/html/${yyyy}-${mm}/${dd}/node_102.htm"
+  },
+  {
+    "name": "平顶山日报",
+    "url": "http://epaper.pdsxww.com/pdsrb/html/2025-08/29/node_2.htm",
+    "templateUrl": "http://epaper.pdsxww.com/pdsrb/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "洛阳日报",
+    "url": "https://lyrb.lyd.com.cn/html2/2025-08/29/node_3.htm",
+    "templateUrl": "https://lyrb.lyd.com.cn/html2/${yyyy}-${mm}/${dd}/node_3.htm"
+  },
+  {
+    "name": "洛阳晚报",
+    "url": "https://lywb.lyd.com.cn/html2/2025-08/29/node_83.htm",
+    "templateUrl": "https://lywb.lyd.com.cn/html2/${yyyy}-${mm}/${dd}/node_83.htm"
+  },
+  {
+    "name": "鹤壁日报",
+    "url": "https://hbrb.hebiw.com/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://hbrb.hebiw.com/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "安阳日报",
+    "url": "https://www.ayrbs.com/szb/pc/column/202508/29/node_01.html",
+    "templateUrl": "https://www.ayrbs.com/szb/pc/column/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "新乡日报",
+    "url": "https://rb.xxrb.com.cn/epaper/2025-08/29/node_1.html",
+    "templateUrl": "https://rb.xxrb.com.cn/epaper/${yyyy}-${mm}/${dd}/node_1.html"
+  },
+  {
+    "name": "焦作日报",
+    "url": "http://paper.jzrb.com/Home/Page/index/mdid/277938.html",
+    "templateUrl": "http://paper.jzrb.com/Home/Page/index/mdid/277938.html"
+  },
+  {
+    "name": "濮阳日报",
+    "url": "http://pyrb.pyxww.com/202508/29/l01.html",
+    "templateUrl": "http://pyrb.pyxww.com/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "漯河日报",
+    "url": "http://rb.lhrb.com.cn/html/2025-08/29/node_2.htm",
+    "templateUrl": "http://rb.lhrb.com.cn/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "商丘日报",
+    "url": "https://epaper.sqrb.com.cn/sqrb/pc/col/202508/29/node_01.html",
+    "templateUrl": "https://epaper.sqrb.com.cn/sqrb/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "三门峡日报",
+    "url": "https://szb.ismx.cn/smxrb/html/2025-08/29/node_17.htm",
+    "templateUrl": "https://szb.ismx.cn/smxrb/html/${yyyy}-${mm}/${dd}/node_17.htm"
+  },
+  {
+    "name": "信阳日报",
+    "url": "https://ribao.xyxww.com.cn/html/2025-08/29/node_2.htm",
+    "templateUrl": "https://ribao.xyxww.com.cn/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "驻马店日报",
+    "url": "http://zmdrb.zmdnews.cn/zmdrb/20250829/html/index.htm",
+    "templateUrl": "http://zmdrb.zmdnews.cn/zmdrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "南阳日报",
+    "url": "http://epaper.01ny.cn/http_rb/html/2025-08/29/node_5.htm",
+    "templateUrl": "http://epaper.01ny.cn/http_rb/html/${yyyy}-${mm}/${dd}/node_5.htm"
+  },
+  {
+    "name": "南阳晚报",
+    "url": "http://epaper.01ny.cn/http_wb/html/2025-08/29/node_21.htm",
+    "templateUrl": "http://epaper.01ny.cn/http_wb/html/${yyyy}-${mm}/${dd}/node_21.htm"
+  },
+  {
+    "name": "周口晚报",
+    "url": "http://www.zhld.com/szb/wbpc/layout/202508/29/node_01.html",
+    "templateUrl": "http://www.zhld.com/szb/wbpc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "十堰日报",
+    "url": "http://syrb.10yan.com/?DateChange=20250829&PageChange=A01",
+    "templateUrl": "http://syrb.10yan.com/?DateChange=${yyyymmdd}&PageChange=A01"
+  },
+  {
+    "name": "十堰晚报",
+    "url": "https://sywb.10yan.com/?DateChange=20250829",
+    "templateUrl": "https://sywb.10yan.com/?DateChange=${yyyymmdd}"
+  },
+  {
+    "name": "武汉晚报",
+    "url": "https://whwb.cjn.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://whwb.cjn.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "武汉晚报",
+    "url": "https://whwb.cjn.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://whwb.cjn.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "楚天都市报",
+    "url": "https://ctdsbepaper.hubeidaily.net/pc/column/202508/29/node_A01.html",
+    "templateUrl": "https://ctdsbepaper.hubeidaily.net/pc/column/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "农村新报",
+    "url": "https://ncxbepaper.hubeidaily.net/pc/column/202508/27/node_01.html",
+    "templateUrl": "https://ncxbepaper.hubeidaily.net/pc/column/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "长江日报",
+    "url": "https://cjrb.cjn.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://cjrb.cjn.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "鄂州日报",
+    "url": "https://ga.eznews.cn/ezrb/2025/20250829/20250829_001/20250829_001.html",
+    "templateUrl": "https://ga.eznews.cn/ezrb/${yyyy}/${yyyymmdd}/${yyyymmdd}_001/${yyyymmdd}_001.html"
+  },
+  {
+    "name": "襄阳日报",
+    "url": "https://xyrb.hj.cn/pc/col/202508/29/node_01.html",
+    "templateUrl": "https://xyrb.hj.cn/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "襄阳晚报",
+    "url": "https://xywb.hj.cn/pc/col/202508/29/node_01.html",
+    "templateUrl": "https://xywb.hj.cn/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "孝感日报",
+    "url": "http://szb.xgrb.cn:9999/epaper/xgrb/html/2025/08/29/01/default.htm",
+    "templateUrl": "http://szb.xgrb.cn:9999/epaper/xgrb/html/${yyyy}/${mm}/${dd}/01/default.htm"
+  },
+  {
+    "name": "荆门日报",
+    "url": "http://paper.jmnews.cn/jmrb/html/2025-08/29/node_3.htm",
+    "templateUrl": "http://paper.jmnews.cn/jmrb/html/${yyyy}-${mm}/${dd}/node_3.htm"
+  },
+  {
+    "name": "黄冈日报",
+    "url": "https://paper.hgdaily.com.cn/hgrb/pc/202508/29/node_01.html",
+    "templateUrl": "https://paper.hgdaily.com.cn/hgrb/pc/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "随州日报",
+    "url": "http://szrb.sz-news.com.cn/szrb/20250829/html/index.htm",
+    "templateUrl": "http://szrb.sz-news.com.cn/szrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "荆州日报",
+    "url": "http://news.cnchu.com/jzrb/pc/html/2025-08/27/nbs.D421000jzrb_A005.htm",
+    "templateUrl": "http://news.cnchu.com/jzrb/pc/html/${yyyy}-${mm}/${dd}/nbs.D421000jzrb_A005.htm"
+  },
+  {
+    "name": "长沙晚报",
+    "url": "https://www.icswb.com/default.php?mod=newspaper&a=gen_one&channel_id=15&publish_date=2025-08-29",
+    "templateUrl": "https://www.icswb.com/default.php?mod=newspaper&a=gen_one&channel_id=15&publish_date=${yyyy}-${mm}-${dd}"
+  },
+  {
+    "name": "星沙时报",
+    "url": "https://xingshashibao.icswb.com/default.php?mod=newspaper&a=gen_one&channel_id=101026&publish_date=2025-08-29",
+    "templateUrl": "https://xingshashibao.icswb.com/default.php?mod=newspaper&a=gen_one&channel_id=101026&publish_date=${yyyy}-${mm}-${dd}"
+  },
+  {
+    "name": "湘潭日报",
+    "url": "https://xtrb.xtol.cn/xtrbpc/column/202508/29/lA1.html",
+    "templateUrl": "https://xtrb.xtol.cn/xtrbpc/column/${yyyymm}/${dd}/lA1.html"
+  },
+  {
+    "name": "咸宁日报",
+    "url": "http://szb.xnnews.com.cn/xnrb/html/2025-08/29/node_5.htm",
+    "templateUrl": "http://szb.xnnews.com.cn/xnrb/html/${yyyy}-${mm}/${dd}/node_5.htm"
+  },
+  {
+    "name": "岳阳日报",
+    "url": "https://papers.803.com.cn/yyrb/2025-08/29/node_1.html",
+    "templateUrl": "https://papers.803.com.cn/yyrb/${yyyy}-${mm}/${dd}/node_1.html"
+  },
+  {
+    "name": "邵阳日报",
+    "url": "https://szb.shaoyangnews.net/syrb/pc/column/202508/29/l01.html",
+    "templateUrl": "https://szb.shaoyangnews.net/syrb/pc/column/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "常德日报",
+    "url": "http://cdrb.cdyee.com/pc/column/202508/29/node_A01.html",
+    "templateUrl": "http://cdrb.cdyee.com/pc/column/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "张家界日报",
+    "url": "http://www.zjjnews.cn/http://paper.zjjnews.cn:8081/zjjrbpc/layout/202508/29/node_01.html",
+    "templateUrl": "http://www.zjjnews.cn/http://paper.zjjnews.cn:8081/zjjrbpc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "衡阳日报",
+    "url": "https://epaper.hyqss.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://epaper.hyqss.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "衡阳晚报",
+    "url": "https://epaper.hyqss.cn/hywb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://epaper.hyqss.cn/hywb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "郴州日报",
+    "url": "https://e.czxww.cn/html/202508/29/node_A01.html",
+    "templateUrl": "https://e.czxww.cn/html/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "益阳日报",
+    "url": "https://epaper.yyrb.cn/20250829/",
+    "templateUrl": "https://epaper.yyrb.cn/${yyyymmdd}/"
+  },
+  {
+    "name": "益阳晚报网",
+    "url": "http://paper.0746news.com/Html/2025-08-29/Qpaper.html",
+    "templateUrl": "http://paper.0746news.com/Html/${yyyy}-${mm}-${dd}/Qpaper.html"
+  },
+  {
+    "name": "怀化日报",
+    "url": "http://paper.0745news.cn/hhrbpc/202508/29/l01.html",
+    "templateUrl": "http://paper.0745news.cn/hhrbpc/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "娄底日报",
+    "url": "https://ldrb.ldnews.cn/2025/08/29/index.html",
+    "templateUrl": "https://ldrb.ldnews.cn/${yyyy}/${mm}/${dd}/index.html"
+  },
+  {
+    "name": "广州日报",
+    "url": "https://gzdaily.dayoo.com/pc/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://gzdaily.dayoo.com/pc/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "南方都市报",
+    "url": "https://epaper.oeeee.com/epaper/A/html/2025-08/29/node_6306.htm",
+    "templateUrl": "https://epaper.oeeee.com/epaper/A/html/${yyyy}-${mm}/${dd}/node_6306.htm"
+  },
+  {
+    "name": "信息时报",
+    "url": "https://epaper.wsqejt.com/html/node/2025-08/29/A1.html",
+    "templateUrl": "https://epaper.wsqejt.com/html/node/${yyyy}-${mm}/${dd}/A1.html"
+  },
+  {
+    "name": "深圳特区报",
+    "url": "https://sztqb.sznews.com/PC/layout/202508/29/node_A01.html",
+    "templateUrl": "https://sztqb.sznews.com/PC/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "深圳晚报",
+    "url": "http://wb.sznews.com/PC/layout/202508/29/node_A01.html",
+    "templateUrl": "http://wb.sznews.com/PC/layout/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "汕头日报",
+    "url": "https://strb.dahuawang.com/col/202508/29/col01.htm",
+    "templateUrl": "https://strb.dahuawang.com/col/${yyyymm}/${dd}/col01.htm"
+  },
+  {
+    "name": "湛江日报",
+    "url": "https://paper.gdzjdaily.com.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://paper.gdzjdaily.com.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "珠江晚报",
+    "url": "http://zjwb.hizh.cn/html/2025-08/24/node_1.htm?v=1",
+    "templateUrl": "http://zjwb.hizh.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "江门日报",
+    "url": "http://dzb.jmrb.com:8080/jmrb/html/2025-08/29/node_22.htm",
+    "templateUrl": "http://dzb.jmrb.com:8080/jmrb/html/${yyyy}-${mm}/${dd}/node_22.htm"
+  },
+  {
+    "name": "佛山日报",
+    "url": "https://epaper.fsonline.com.cn/fsrb/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://epaper.fsonline.com.cn/fsrb/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "茂名日报",
+    "url": "https://www.mm111.net/mpaper/2025-08/29/node_1.html",
+    "templateUrl": "https://www.mm111.net/mpaper/${yyyy}-${mm}/${dd}/node_1.html"
+  },
+  {
+    "name": "西江日报",
+    "url": "http://xjrb.xjrb.com:8200/epaper/xjrb/2025/08/29/A01/12703204.shtml",
+    "templateUrl": "http://xjrb.xjrb.com:8200/epaper/xjrb/${yyyy}/${mm}/${dd}/A01/12703204.shtml"
+  },
+  {
+    "name": "惠州日报",
+    "url": "http://e.hznews.com/hzrb/pc/202508/29/node_A01.html",
+    "templateUrl": "http://e.hznews.com/hzrb/pc/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "梅州日报",
+    "url": "https://mzrb.meizhou.cn/html/2025-08/29/node_2.htm",
+    "templateUrl": "https://mzrb.meizhou.cn/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "汕尾日报",
+    "url": "http://epaper.shanweinews.net/u/res/skin/epaper/htm/szb.html?siteid=2A90839E2034DF53854DA912D5496033",
+    "templateUrl": "http://epaper.shanweinews.net/u/res/skin/epaper/htm/szb.html?siteid=2A90839E2034DF53854DA912D5496033"
+  },
+  {
+    "name": "阳江日报",
+    "url": "https://yjdaily.yjrb.com.cn/#/news_paper/2025-08-29/A/01/0",
+    "templateUrl": "https://yjdaily.yjrb.com.cn/#/news_paper/${yyyy}-${mm}-${dd}/A/01/0"
+  },
+  {
+    "name": "河源日报",
+    "url": "http://epaper.hyrbnews.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.hyrbnews.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "东莞日报",
+    "url": "https://epaper.timedg.com/ebook/custom/paper/timedg",
+    "templateUrl": "https://epaper.timedg.com/ebook/custom/paper/timedg"
+  },
+  {
+    "name": "清远日报",
+    "url": "http://epaper.qyrb.com:7777/content/20250829/PageA01JQ.htm",
+    "templateUrl": "http://epaper.qyrb.com:7777/content/${yyyymmdd}/PageA01JQ.htm"
+  },
+  {
+    "name": "潮州日报",
+    "url": "https://www.chaozhoudaily.com/upload/column/202508/29/l01.html",
+    "templateUrl": "https://www.chaozhoudaily.com/upload/column/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "中山日报",
+    "url": "https://epaper.zsnews.cn/epaper/zsrb/paperdate/20250829.html",
+    "templateUrl": "https://epaper.zsnews.cn/epaper/zsrb/paperdate/${yyyymmdd}.html"
+  },
+  {
+    "name": "揭阳日报",
+    "url": "http://jyrb.jynews.net/news/index20250829.html",
+    "templateUrl": "http://jyrb.jynews.net/news/index${yyyymmdd}.html"
+  },
+  {
+    "name": "云浮日报",
+    "url": "http://epaper.yunfudaily.com/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.yunfudaily.com/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "南宁日报",
+    "url": "http://www.nnwb.com/nnwb/20250829/html/index.htm",
+    "templateUrl": "http://www.nnwb.com/nnwb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "南宁晚报",
+    "url": "http://www.nnwb.com/nnwb/20250829/html/index.htm",
+    "templateUrl": "http://www.nnwb.com/nnwb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "桂林日报",
+    "url": "http://epaper.guilinlife.com/glrbh5/glrb/20250829/Page01BC.htm",
+    "templateUrl": "http://epaper.guilinlife.com/glrbh5/glrb/${yyyymmdd}/Page01BC.htm"
+  },
+  {
+    "name": "桂林晚报",
+    "url": "https://epaper.guilinlife.com/glwbpc/glwb/20250829/Page01BC.htm",
+    "templateUrl": "https://epaper.guilinlife.com/glwbpc/glwb/${yyyymmdd}/Page01BC.htm"
+  },
+  {
+    "name": "贵港日报",
+    "url": "https://ggrb.ggnews.com.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://ggrb.ggnews.com.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "钦州日报",
+    "url": "https://qzrb.gxqzxw.com/pc/column/202508/29/node_01.html",
+    "templateUrl": "https://qzrb.gxqzxw.com/pc/column/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "玉林日报",
+    "url": "https://www.gxylnews.com/ylrb/PC/202508/29/node_A01.html",
+    "templateUrl": "https://www.gxylnews.com/ylrb/PC/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "来宾日报",
+    "url": "https://epaper.lbnews.com.cn/pc/col/202508/29/node_01.html",
+    "templateUrl": "https://epaper.lbnews.com.cn/pc/col/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "三亚日报",
+    "url": "http://epaper.sanyarb.com.cn/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "http://epaper.sanyarb.com.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "海口日报",
+    "url": "https://szb.hkwb.net/epaper/read.do?m=i&iid=13672&idate=1_2025-08-29",
+    "templateUrl": "https://szb.hkwb.net/epaper/read.do?m=i&iid=13672&idate=1_${yyyy}-${mm}-${dd}"
+  },
+  {
+    "name": "攀枝花日报",
+    "url": "https://pzhrb.pzhkai.com/html/202508/29/node_01.html",
+    "templateUrl": "https://pzhrb.pzhkai.com/html/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "成都日报",
+    "url": "https://www.cdrb.com.cn/epaper/cdrbpc/202508/29/l01.html",
+    "templateUrl": "https://www.cdrb.com.cn/epaper/cdrbpc/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "泸州日报",
+    "url": "http://lzby.lzep.cn:8088/lzrb/202508/29/node_01.html",
+    "templateUrl": "http://lzby.lzep.cn:8088/lzrb/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "绵阳日报",
+    "url": "http://epaper.myrb.net/html/2025-07/21/node_2.htm",
+    "templateUrl": "http://epaper.myrb.net/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "德阳日报",
+    "url": "http://history.dywang.cn:8389/index.php?m=home&c=Nparticle&a=lists&qiid=10189",
+    "templateUrl": "http://history.dywang.cn:8389/index.php?m=home&c=Nparticle&a=lists&qiid=10189"
+  },
+  {
+    "name": "遂宁日报",
+    "url": "https://snrb.snxw.com/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://snrb.snxw.com/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "遂宁日报",
+    "url": "https://snrb.snxw.com/html/2025-08/29/node_1.htm?v=1",
+    "templateUrl": "https://snrb.snxw.com/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "广元日报",
+    "url": "https://e.gyxww.cn/gyrb/html/202508/29/node_A01.html",
+    "templateUrl": "https://e.gyxww.cn/gyrb/html/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "南充日报",
+    "url": "http://xncrb.cnncw.cn/list/20250829/A1.html",
+    "templateUrl": "http://xncrb.cnncw.cn/list/${yyyymmdd}/A1.html"
+  },
+  {
+    "name": "眉山日报",
+    "url": "https://szb.mshw.net/html/2025-08/29/node_2.htm",
+    "templateUrl": "https://szb.mshw.net/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "乐山日报",
+    "url": "https://rb.lsrbs.net/index.php?m=home&c=Nparticle&a=lists&qiid=12768",
+    "templateUrl": "https://rb.lsrbs.net/index.php?m=home&c=Nparticle&a=lists&qiid=12768"
+  },
+  {
+    "name": "内江日报",
+    "url": "https://epaper.scnjnews.com/pc/202508/29/node_01.html",
+    "templateUrl": "https://epaper.scnjnews.com/pc/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "雅安日报",
+    "url": "https://epaper.beiww.com/pc/col/202508/29/l01.html",
+    "templateUrl": "https://epaper.beiww.com/pc/col/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "达州日报",
+    "url": "https://dzrb.dzrm.cn/html/202508/29/node_01.html",
+    "templateUrl": "https://dzrb.dzrm.cn/html/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "贵阳日报",
+    "url": "https://rb.gywb.cn/epaper/gyrb/html/2025-08/29/node_1914.htm",
+    "templateUrl": "https://rb.gywb.cn/epaper/gyrb/html/${yyyy}-${mm}/${dd}/node_1914.htm"
+  },
+  {
+    "name": "遵义晚报",
+    "url": "http://zywb.zunyiol.cn/html/2025-08/28/node_1.htm?v=1",
+    "templateUrl": "http://zywb.zunyiol.cn/html/${yyyy}-${mm}/${dd}/node_1.htm?v=1"
+  },
+  {
+    "name": "昆明日报",
+    "url": "http://daily.clzg.cn/html/2025-08/29/node_281.htm",
+    "templateUrl": "http://daily.clzg.cn/html/${yyyy}-${mm}/${dd}/node_281.htm"
+  },
+  {
+    "name": "铜仁日报",
+    "url": "http://szb.tongren.gov.cn/trrb/202508/29/node_01.html",
+    "templateUrl": "http://szb.tongren.gov.cn/trrb/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "玉溪日报",
+    "url": "http://www.yxdaily.com/epaper/yxrb/html/2025/08/29/A01/default.htm",
+    "templateUrl": "http://www.yxdaily.com/epaper/yxrb/html/${yyyy}/${mm}/${dd}/A01/default.htm"
+  },
+  {
+    "name": "曲靖日报",
+    "url": "https://epaper.qjrb.cn/202508/29/node_01.html",
+    "templateUrl": "https://epaper.qjrb.cn/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "丽江日报",
+    "url": "https://szb.lijiang.cn/pc/layout/202508/29/l01.html",
+    "templateUrl": "https://szb.lijiang.cn/pc/layout/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "西安日报",
+    "url": "https://epaper.xiancn.com/newxarb/pc/html/202508/29/node_01.html",
+    "templateUrl": "https://epaper.xiancn.com/newxarb/pc/html/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "拉萨日报",
+    "url": "http://www.lasaribao.com/lsrb/pc/layout/202508/28/col01.html",
+    "templateUrl": "http://www.lasaribao.com/lsrb/pc/layout/${yyyymm}/${dd}/col01.html"
+  },
+  {
+    "name": "咸阳日报",
+    "url": "https://epaper.sxxynews.com.cn/xyrb/20250829/html/index.htm",
+    "templateUrl": "https://epaper.sxxynews.com.cn/xyrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "宝鸡日报",
+    "url": "https://bjrb.joyhua.cn/bjrb/20250829/html/index.htm",
+    "templateUrl": "https://bjrb.joyhua.cn/bjrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "汉中日报",
+    "url": "http://siteews.hanzhongnews.cn/hzrb/20250829/html/index.htm",
+    "templateUrl": "http://siteews.hanzhongnews.cn/hzrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "延安日报",
+    "url": "https://paper.yanews.cn/index.html",
+    "templateUrl": "https://paper.yanews.cn/index.html"
+  },
+  {
+    "name": "榆林日报",
+    "url": "http://szb.ylrb.com/html/2025/20250829/20250829_001/20250829_001_8799.html#0",
+    "templateUrl": "http://szb.ylrb.com/html/${yyyy}/${yyyymmdd}/${yyyymmdd}_001/${yyyymmdd}_001_8799.html#0"
+  },
+  {
+    "name": "渭南日报",
+    "url": "https://szb.wnnews.cn/wnrb/20250829/html/index.htm",
+    "templateUrl": "https://szb.wnnews.cn/wnrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "铜川日报",
+    "url": "https://szb.tcsrm.cn/tcrb/20250829/html/index.htm",
+    "templateUrl": "https://szb.tcsrm.cn/tcrb/${yyyymmdd}/html/index.htm"
+  },
+  {
+    "name": "安康日报",
+    "url": "https://sjk.akxw.cn/epaper/read.do?m=i&iid=3683&idate=1_2025-08-29",
+    "templateUrl": "https://sjk.akxw.cn/epaper/read.do?m=i&iid=3683&idate=1_${yyyy}-${mm}-${dd}"
+  },
+  {
+    "name": "嘉峪关日报",
+    "url": "http://jygrb.jygxw.cn/pc/layout/202507/08/node_2.html",
+    "templateUrl": "http://jygrb.jygxw.cn/pc/layout/${yyyymm}/${dd}/node_2.html"
+  },
+  {
+    "name": "兰州日报",
+    "url": "https://lzrb.lzbs.com.cn/202508/29/node_R01.html",
+    "templateUrl": "https://lzrb.lzbs.com.cn/${yyyymm}/${dd}/node_R01.html"
+  },
+  {
+    "name": "兰州晚报",
+    "url": "https://lzwb.lzbs.com.cn/202508/29/node_A01.html",
+    "templateUrl": "https://lzwb.lzbs.com.cn/${yyyymm}/${dd}/node_A01.html"
+  },
+  {
+    "name": "金昌日报",
+    "url": "http://www.jinchangdaily.com/epaper/pc/layout/202508/29/l01.html",
+    "templateUrl": "http://www.jinchangdaily.com/epaper/pc/layout/${yyyymm}/${dd}/l01.html"
+  },
+  {
+    "name": "张掖日报",
+    "url": "http://www.zyrb.com/202508/28/node_ZYRB01.html",
+    "templateUrl": "http://www.zyrb.com/${yyyymm}/${dd}/node_ZYRB01.html"
+  },
+  {
+    "name": "天水日报",
+    "url": "http://60.165.100.97:9999/epaper/htm/tsrb/content/20250829/Page01HO.htm",
+    "templateUrl": "http://60.165.100.97:9999/epaper/htm/tsrb/content/${yyyymmdd}/Page01HO.htm"
+  },
+  {
+    "name": "酒泉日报",
+    "url": "https://h5.newaircloud.com/newsepaper/10341_167115_1829934_jqrmt.html",
+    "templateUrl": "https://h5.newaircloud.com/newsepaper/10341_167115_1829934_jqrmt.html"
+  },
+  {
+    "name": "陇东报",
+    "url": "https://paper.qingyangwang.com.cn/pc/layout/202508/29/node_1.html",
+    "templateUrl": "https://paper.qingyangwang.com.cn/pc/layout/${yyyymm}/${dd}/node_1.html"
+  },
+  {
+    "name": "西宁晚报",
+    "url": "http://www.xnwbw.com/html/2025-08/29/node_2.htm",
+    "templateUrl": "http://www.xnwbw.com/html/${yyyy}-${mm}/${dd}/node_2.htm"
+  },
+  {
+    "name": "陇南日报",
+    "url": "https://szb.gansudaily.com.cn/lnrb/pc/layout/202508/29/col01.html",
+    "templateUrl": "https://szb.gansudaily.com.cn/lnrb/pc/layout/${yyyymm}/${dd}/col01.html"
+  },
+  {
+    "name": "银川晚报",
+    "url": "https://szb.ycfbapp.com/ycwb/pc/layout/202508/29/node_01.html",
+    "templateUrl": "https://szb.ycfbapp.com/ycwb/pc/layout/${yyyymm}/${dd}/node_01.html"
+  },
+  {
+    "name": "中卫日报",
+    "url": "http://124.224.204.62:8081/szb/pc/202508/29/l1.html",
+    "templateUrl": "http://124.224.204.62:8081/szb/pc/${yyyymm}/${dd}/l1.html"
+  },
+  {
+    "name": "乌鲁木齐晚报",
+    "url": "http://wlmqszb.womob.cn/Html/szbz/20250829/Index.Html",
+    "templateUrl": "http://wlmqszb.womob.cn/Html/szbz/${yyyymmdd}/Index.Html"
+  },
+  {
+    "name": "固原日报",
+    "url": "https://szb.gyxww.net/html/202508/29/node_1.html",
+    "templateUrl": "https://szb.gyxww.net/html/${yyyymm}/${dd}/node_1.html"
+  }
+]

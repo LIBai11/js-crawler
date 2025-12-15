@@ -1,0 +1,8 @@
+node_modules
+demp/articles
+demp/articles_only
+demp/articles_filtered
+demp/final_articles
+__pychahe__
+venv
+logs
